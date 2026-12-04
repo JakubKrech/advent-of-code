@@ -15,9 +15,11 @@
 
 - **Day 1: [Dusty Shed][i1]**
 - **Day 2: [Fulminating Farmland][i2]**
+- **Day 3: [Foggy Forest][i3]**
 
 [i1]: advent-of-code-2026/day_01.py
 [i2]: advent-of-code-2026/day_02.py
+[i3]: advent-of-code-2026/day_03.py
 
 # Advent of Code 2025 :christmas_tree: - Python :snake:
 
